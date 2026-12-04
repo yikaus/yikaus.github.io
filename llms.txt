@@ -16,6 +16,7 @@
 - **Agentic AI & Engineering Economics:** Modeling enterprise AI TCO (L1 assistants to L4 agentic systems) and terminal-native, agent-first workflows.
 
 ## Featured Projects
+- **MCP / CLI Capability Simulator (`mcpcli-capability-simulator`):** Interactive agent architecture simulator comparing Raw CLI / Bash, Flat MCP, and a 3-plane Layered Enterprise Platform across Control Plane policy, Capability Gateway DLP, isolated sandbox filtering, and token economics (TypeScript, React/Vite, MCP). Live: https://yikaus.github.io/mcpcli-capability-simulator/ | Repo: https://github.com/yikaus/mcpcli-capability-simulator
 - **Intelligence Economics (`aitco`):** Enterprise agentic AI TCO & 5-year forecast simulator exploring the "Inference Paradox" (TypeScript, WebMCP, Cloudflare Workers). Live: https://yikaus.github.io/aitco/ | Repo: https://github.com/yikaus/aitco
 - **MiniSocial (`minit`):** Mobile-first microblog on one Cloudflare Worker (React/Vite, Hono, Better Auth on D1, R2, KV, Queues). Live: https://minisocial.yikaus.workers.dev | Repo: https://github.com/yikaus/minit
 - **HashiStack & Nomad Demo:** Bootstrapping Consul/Nomad/Vault on AWS (`hashistack`, https://github.com/yikaus/hashistack) and Docker service scheduling/discovery with Nomad, Consul, and HAProxy (`nomad-demo`, https://github.com/yikaus/nomad-demo).
